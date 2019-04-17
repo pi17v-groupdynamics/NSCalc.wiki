@@ -32,13 +32,13 @@
 
 # Требования к проектируемой системе
 
-* System Feature “Structure”
+* [**System Feature "Structure"**](https://github.com/pi17v-groupdynamics/NSCalc/wiki/SRS#31-system-feature-structure)
 
-* System Feature “Swap”
+* [**System Feature "Swap"**](https://github.com/pi17v-groupdynamics/NSCalc/wiki/SRS#32-system-feature-swap)
 
-* System Feature “Character calculations”
+* [**System Feature "Character calculations"**](https://github.com/pi17v-groupdynamics/NSCalc/wiki/SRS#33-system-feature-character-calculations)
 
-* System Feature “Priority”
+* [**System Feature "Priority"**](https://github.com/pi17v-groupdynamics/NSCalc/wiki/SRS#34-system-feature-priority)
 
 
 # Макет интерфейса
