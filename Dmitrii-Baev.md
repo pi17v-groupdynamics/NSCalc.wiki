@@ -1,6 +1,6 @@
-# [Dmitrii Baev](https://github.com/DmitrieBaev)
+# [_Dmitrii Baev_](https://github.com/DmitrieBaev)
 ## UI/UX дизайнер/QA
-## [User Stories](https://github.com/pi17v-groupdynamics/NSCalc/wiki/User-Stories#dmitrii-baev)
+## [_User Stories_](https://github.com/pi17v-groupdynamics/NSCalc/wiki/User-Stories#dmitrii-baev)
 ### Основные задачи
 1. Создание прототипов интерфейса и их тестирование.
 2. Планировка пользовательского опыта.
