@@ -1,6 +1,6 @@
 # NSCalc
 
-## [_Vitaliy Manoylo_](https://github.com/pi17v-groupdynamics/NSCalc/wiki/Vitaly-Manoylo)(TL), [_Oleg Ruban_](https://github.com/pi17v-groupdynamics/NSCalc/wiki/Oleg-Ruban) (SE), [_Dmitrii Baev_](https://github.com/pi17v-groupdynamics/NSCalc/wiki/Dmitrii-Baev)(SE), [_Dmitrii Brozhko_](https://github.com/pi17v-groupdynamics/NSCalc/wiki/Dmitrii-Brozhko)(Manager)
+## [_Vitaly Manoylo_](https://github.com/pi17v-groupdynamics/NSCalc/wiki/Vitaly-Manoylo)(TL), [_Oleg Ruban_](https://github.com/pi17v-groupdynamics/NSCalc/wiki/Oleg-Ruban) (SE), [_Dmitrii Baev_](https://github.com/pi17v-groupdynamics/NSCalc/wiki/Dmitrii-Baev)(SE), [_Dmitrii Brozhko_](https://github.com/pi17v-groupdynamics/NSCalc/wiki/Dmitrii-Brozhko)(Manager)
 
 ## Техническое задание
 
